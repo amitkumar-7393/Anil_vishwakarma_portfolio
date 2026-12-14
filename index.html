@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anil Vishwakarma | Individual Group Leader</title>
+<meta name="claude:search" content="Personal portfolio website of Anil Vishwakarma, an Individual Group Leader. Visitors can explore skills, a career journey and education, switch light or dark theme, and prepare a message to him. Navy, cobalt and amber design with an animated network hero.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#home"><span class="mark">AV</span><span>Anil Vishwakarma</span></a>
+    <button class="icon-btn menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#journey">Journey</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <button class="icon-btn" id="themeBtn">Dark mode</button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="home">
+    <canvas id="net" aria-hidden="true"></canvas>
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <p class="status"><i></i>Currently working at Paytm</p>
+        <h1>Anil Vishwakarma</h1>
+        <p class="role">Individual Group Leader</p>
+        <p class="lead">I coordinate people and time with a responsible, punctual and adaptable approach, so that team and business goals get met.</p>
+        <div class="actions">
+          <a class="btn solid" href="#contact">Work with me</a>
+          <a class="btn ghost" href="#journey">See my journey</a>
+        </div>
+      </div>
+      <aside class="card-id" id="idCard" aria-label="Profile summary">
+        <div class="avatar" role="img" aria-label="Initials AV">AV</div>
+        <h2>Anil Vishwakarma</h2>
+        <p>Individual Group Leader</p>
+        <dl>
+          <div><dt>Company</dt><dd>Paytm</dd></div>
+          <div><dt>Location</dt><dd>Noida, UP</dd></div>
+          <div><dt>Experience</dt><dd>About 1 year</dd></div>
+          <div><dt>Languages</dt><dd>Hindi, English</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap split">
+      <h2 class="title">A team leader who shows up and follows through</h2>
+      <div>
+        <p class="big">I currently work with Paytm, where about one year of professional experience has taken me into an Individual Group Leader role.</p>
+        <p>I am interested in leadership, coordination and achieving team and business objectives. Alongside work, I am pursuing a Master of Arts from Bundelkhand University.</p>
+        <div class="pillars">
+          <article><h3>Responsible</h3><p>I take ownership of the work in front of me.</p></article>
+          <article><h3>Punctual</h3><p>I respect timelines and other people's time.</p></article>
+          <article><h3>Adaptable</h3><p>I adjust when priorities or situations change.</p></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="skills">
+    <div class="wrap">
+      <h2 class="title">Core skills</h2>
+      <div class="filters" role="group" aria-label="Filter skills">
+        <button aria-pressed="true" data-f="all">All</button>
+        <button aria-pressed="false" data-f="lead">Leadership</button>
+        <button aria-pressed="false" data-f="work">Work habits</button>
+        <button aria-pressed="false" data-f="tech">Computer</button>
+      </div>
+      <ul class="skills" id="skillList">
+        <li data-c="lead"><h3>Leadership mindset</h3><p>Taking initiative and keeping the group focused on its goal.</p></li>
+        <li data-c="lead"><h3>Team coordination</h3><p>Keeping people and tasks aligned with each other.</p></li>
+        <li data-c="lead"><h3>Communication</h3><p>Sharing information clearly, in Hindi and English.</p></li>
+        <li data-c="work"><h3>Time management</h3><p>Planning work so it is finished when it is needed.</p></li>
+        <li data-c="work"><h3>Adaptability</h3><p>Staying effective when plans change.</p></li>
+        <li data-c="work"><h3>Punctuality</h3><p>Being on time, consistently.</p></li>
+        <li data-c="tech"><h3>Computer knowledge</h3><p>Basic computer skills, backed by CCC certification.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="journey">
+    <div class="wrap split">
+      <div>
+        <h2 class="title">My journey</h2>
+        <p class="muted">Select a step to read about it.</p>
+      </div>
+      <div>
+        <div class="steps" role="tablist" aria-label="Career journey" id="steps"></div>
+        <div class="panel" id="panel" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="education">
+    <div class="wrap">
+      <h2 class="title">Education and certification</h2>
+      <div class="edu">
+        <article><span>Pursuing</span><h3>Master of Arts</h3><p>Bundelkhand University, Jhansi</p></article>
+        <article><span>2020</span><h3>Bachelor of Arts</h3><p>Dr. Hari Singh Gour University, Sagar</p></article>
+        <article><span>2017</span><h3>Class XII</h3><p>Madhya Pradesh Board</p></article>
+        <article><span>2015</span><h3>Class X</h3><p>CBSE Board</p></article>
+        <article class="cert"><span>Technical</span><h3>CCC Certification</h3><p>Basic knowledge of computers</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="wrap split">
+      <div>
+        <h2 class="title">Let's talk</h2>
+        <p>Reach me about work opportunities.</p>
+        <ul class="reach">
+          <li><small>Email</small><a id="mail" href="mailto:anilbishwakarma784@gmail.com">anilvishwakarma784@gmail.com</a><button data-copy="mail">Copy</button></li>
+          <li><small>Phone</small><a id="tel" href="tel:+918319675028">+91 83196 75028</a><button data-copy="tel">Copy</button></li>
+          <li><small>Location</small><span>Noida, Uttar Pradesh</span></li>
+        </ul>
+      </div>
+      <form id="form" novalidate>
+        <label for="name">Your name</label>
+        <input id="name" autocomplete="name">
+        <label for="topic">Subject</label>
+        <select id="topic"><option>Job opportunity</option><option>Collaboration</option><option>General enquiry</option></select>
+        <label for="msg">Message</label>
+        <textarea id="msg" rows="5"></textarea>
+        <p class="note" id="note" role="status"></p>
+        <button class="btn solid" type="submit">Prepare email</button>
+        <div id="draft" hidden>
+          <p>Open it in your email app, or copy the text and send it yourself.</p>
+          <pre id="draftText"></pre>
+          <a class="btn solid" id="openMail">Open email app</a>
+          <button type="button" class="btn ghost" data-copy="draftText">Copy message</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap foot"><span>© 2026 Anil Vishwakarma</span><a href="#home">Back to top</a></div></footer>
+<script src="app.js"></script>
+</body>
+</html>
